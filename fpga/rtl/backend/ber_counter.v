@@ -3,8 +3,6 @@
 // Mirrors tx_nco.gen_bits() and rx_backend_eval.count_errors().
 // rx_bits: {I_bit, Q_bit}; consume only when rx_valid is high.
 // Counters: unsigned 32-bit, modulo 2^32.
-// Latency: counters update on the edge accepting rx_valid.
-// START_SYMBOL is a symbol index offset, NOT a clock-cycle delay.
 module ber_counter #(
     parameter integer L = `PRBS_LEN,
     parameter [L-1:0] SEED = `PRBS_SEED,

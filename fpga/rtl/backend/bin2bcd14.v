@@ -1,6 +1,6 @@
-// bin2bcd14.v  (Part D)
+// bin2bcd14.v
 // Sequential double-dabble: converts a 14-bit value (0..9999 after saturation) to 4 BCD digits.
-// Runs continuously; `bcd` updates every ~16 clocks. Used only for the display, so latency does not matter.
+// Runs continuously; `bcd` updates every ~16 clocks. Used only for the display.
 module bin2bcd14 (
     input  wire clk,
     input  wire rst,

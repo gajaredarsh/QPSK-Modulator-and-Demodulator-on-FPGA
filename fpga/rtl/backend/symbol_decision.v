@@ -3,7 +3,6 @@
 // Mirrors rx_backend_eval.decide().
 // Inputs: signed W-bit accumulated I/Q; symbol_en marks a valid pair.
 // Outputs: {I_bit, Q_bit}, valid for one clock.
-// Latency: one register stage; synchronous active-high reset.
 module symbol_decision #(
     parameter integer W = `RXC_ACC_BITS
 )(

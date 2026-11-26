@@ -1,9 +1,6 @@
-// seg7_display.v  (Part D)
+// seg7_display.v
 // Drives one 4-digit multiplexed seven-segment bank (the board has two).
-// Digit codes (4 bits each, d0 = rightmost digit):
-//   0-9 = decimal digit, 4'hA = blank, 4'hB = 'd', 4'hC = 'F', 4'hD = 'n', 4'hE = 'E', 4'hF = '-'
-// Polarity: set SEG_ACTIVE_LOW / AN_ACTIVE_LOW to match the board. The Boolean board is
-// believed to use active-low anodes and cathodes; if the display looks inverted, flip the parameters.
+// Polarity: set SEG_ACTIVE_LOW / AN_ACTIVE_LOW to match the board..
 // seg[6:0] = {g,f,e,d,c,b,a}, seg[7] = decimal point (always off).
 module seg7_display #(
     parameter SEG_ACTIVE_LOW = 1,
